@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: d22b4afc3da98387834fe63986158a76_b6bf0147f81911f1a94f525400de85a5
+    ReservedCode1: vSUFkzwYR0PlmNxSE+v/T7SRhO42RSPTvVTLTOjNnFszteWqT3tpJ3W0HMf/JfgZiI/gUMVd5U30OYOxZgqQn86uGwrMqwMlVxrcstvFuVjyiZ2WsDZ1496fw94LvrvBtUqHCBXsUl8gB5nUM6NswL+aEwbf4MoCac1e7sOvirXkNeS21b6w8P9cjxs=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: d22b4afc3da98387834fe63986158a76_b6bf0147f81911f1a94f525400de85a5
+    ReservedCode2: vSUFkzwYR0PlmNxSE+v/T7SRhO42RSPTvVTLTOjNnFszteWqT3tpJ3W0HMf/JfgZiI/gUMVd5U30OYOxZgqQn86uGwrMqwMlVxrcstvFuVjyiZ2WsDZ1496fw94LvrvBtUqHCBXsUl8gB5nUM6NswL+aEwbf4MoCac1e7sOvirXkNeS21b6w8P9cjxs=
+---
+
 # GitHub Desktop 中文补丁
 
 GitHub Desktop 中文补丁（非官方界面汉化补丁）——为 GitHub Desktop 的**菜单栏与右键上下文菜单**提供简体中文译文的一键安装脚本。
@@ -167,3 +178,4 @@ GitHub Desktop 仍在运行。完全退出应用后重试。
 ## 许可
 
 本项目以 [MIT 许可](LICENSE) 发布，Copyright (c) 2026 github-desktop-zh-cn-patch contributors。
+*（内容由AI生成，仅供参考）*
